@@ -1,0 +1,9 @@
+kind: wasmer.io/App.v0
+name: pidie-mart
+owner: thenchapter
+package: .
+
+volumes:
+  - name: pidie-data
+    mount: /app/storage/app/pidiemart
+app_id: da_RjPIgtQUEZMg
